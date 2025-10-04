@@ -1,0 +1,15 @@
+.container{
+    -fx-alignment: center;
+    -fx-border-color: black;
+}
+
+.parentGridBlock{
+    -fx-alignment: center;
+    -fx-border-color: black;
+}
+
+.textfield{
+    -fx-alignment: center;
+    -fx-pref-width: 65;
+    -fx-pref-height: 65;
+}
